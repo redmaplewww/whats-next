@@ -1,13 +1,13 @@
-# `project-propeller` · 项目推进器
+# What's Next (`whats-next`) · 项目推进器
 
 **Zero-dependency strategic advisor & architecture radar Agent Skill — step out of coding tunnel vision to see what to build, optimize, test, and fix next.**  
-**零第三方依赖的跨栈「项目推进器」Agent Skill：跳出编码隧道态，结合模块全景雷达与五层准确率护栏，给出有源码实证的新增功能、模块优化、模块测试与隐性暗雷诊断。**
+**零第三方依赖的跨栈「What's Next / 项目推进器」Agent Skill：跳出编码隧道态，结合模块全景雷达与五层准确率护栏，给出有源码实证的新增功能、模块优化、模块测试与隐性暗雷诊断。**
 
 Works across **Antigravity · Claude Code · Codex CLI · Cursor · Windsurf · OpenCode · ZCode · Cline / Roo Code · Gemini CLI**.
 
 ---
 
-## Why `project-propeller`?
+## Why What's Next?
 
 When you pause mid-project and ask an AI coding agent *"what should I do next?"*, generic prompts usually fail in one of three ways:
 
@@ -63,14 +63,14 @@ One read-only command gathers 10 structured dimensions across **Python / Node / 
 
 ### Option 1: One-Command Universal Skill Install (`npx skills`)
 ```bash
-npx skills add redmaplewww/project-propeller
+npx skills add redmaplewww/whats-next
 ```
 
 ### Option 2: Manual Clone (Antigravity / Claude Code / Codex CLI / Cursor / ZCode)
 Clone into your global or project skills directory (e.g. `~/.agents/skills/project-propeller` or `~/.claude/skills/project-propeller`):
 
 ```bash
-git clone https://github.com/redmaplewww/project-propeller.git ~/.agents/skills/project-propeller
+git clone https://github.com/redmaplewww/whats-next.git ~/.agents/skills/project-propeller
 ```
 
 ### Verify & (Optional) Wire the Fast Hook
@@ -130,7 +130,7 @@ Every propulsion brief stays concise (~1.5 screens) and structured into 4 clear 
 ## Repository Structure
 
 ```text
-project-propeller/
+whats-next/
 ├── SKILL.md                              # Main protocol, 5-layer accuracy guardrails & v3 template
 ├── scripts/
 │   ├── propel.py                         # Zero-dependency cross-stack radar, landscape & brief CLI
