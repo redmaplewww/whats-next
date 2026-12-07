@@ -1,0 +1,23 @@
+# Local agent shadow memory & private task specs (never publish)
+.agents/
+AGENTS.md
+docs/zcode-tasks/
+docs/codex-tasks/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Local runtime state, secrets & OS files
+.env
+.env.*
+*.log
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db
