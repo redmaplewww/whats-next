@@ -913,7 +913,7 @@ def test_tc09_hook_latency_empty_index(iso):
 
 def test_tc09_hook_fail_open_malformed_inputs(iso):
     proj = make_simple_project(iso["tmp"] / "hook-failopen")
-    key = os.path.normcase(os.path.abspath(str(proj)))
+    key = os.path.normcase(os.path.realpath(str(proj)))
     idx_file = iso["prop"] / "unread_index.json"
     meta_file = iso["prop"] / "brief_meta.json"
 
@@ -950,7 +950,7 @@ def test_tc09_hook_dedupe_urgent_and_parent_child_match(iso):
     cli_json(run_cli(["save-brief", "--project", str(proj), "--markdown-file", str(md)], iso["env"]))
 
     idx = json.loads((iso["prop"] / "unread_index.json").read_text(encoding="utf-8"))
-    meta_path = Path(idx["entries"][os.path.normcase(os.path.abspath(str(proj)))])
+    meta_path = Path(idx["entries"][os.path.normcase(os.path.realpath(str(proj)))])
     meta_before = json.loads(meta_path.read_text(encoding="utf-8"))
     assert meta_before["unread"] is True
 

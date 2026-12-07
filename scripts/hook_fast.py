@@ -12,13 +12,13 @@ import sys
 def _home_dir():
     override = os.environ.get("PROPELLER_HOME", "").strip()
     if override:
-        return os.path.abspath(os.path.expanduser(override))
+        return os.path.realpath(os.path.expanduser(override))
     user_home = os.environ.get("USERPROFILE") or os.environ.get("HOME") or ""
-    return os.path.join(user_home, ".agents", "propeller")
+    return os.path.realpath(os.path.join(user_home, ".agents", "propeller"))
 
 
 def _norm(p):
-    return os.path.normcase(os.path.abspath(p))
+    return os.path.normcase(os.path.realpath(os.path.expanduser(p)))
 
 
 def _is_urgent(text):
